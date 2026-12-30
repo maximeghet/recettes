@@ -6,27 +6,23 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#B9EFCB">
 <title>Recettes</title>
-<meta name="apple-mobile-web-app-title" content="Recettes">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" href="apple-touch-icon.png">
-<script>
-const CARNET='https://claude.ai/artifact/MNf6GXgVN5wkhKCmgL7JB6';
-if(new URLSearchParams(location.search).has('go'))location.replace(CARNET);
-else history.replaceState(null,'','?go');
-</script>
+<script>if(new URLSearchParams(location.search).has('go'))location.replace('https://claude.ai/artifact/MNf6GXgVN5wkhKCmgL7JB6')</script>
 <style>
-:root{color-scheme:light}
-body{margin:0;min-height:100dvh;display:grid;place-content:center;justify-items:center;gap:20px;padding:32px;box-sizing:border-box;text-align:center;font:17px/1.45 -apple-system,system-ui,sans-serif;background:#B9EFCB;color:#0F4A37}
+body{margin:0;min-height:100dvh;display:grid;place-content:center;justify-items:center;gap:18px;padding:32px 24px;box-sizing:border-box;font:17px/1.45 -apple-system,system-ui,sans-serif;background:#B9EFCB;color:#0F4A37}
 img{width:148px;height:148px}
-h1{font-size:28px;margin:0;letter-spacing:-.02em}
-ol{margin:0;padding-left:22px;text-align:left;display:grid;gap:8px;max-width:310px}
-a{display:block;background:#0F4A37;color:#FFF7F0;text-decoration:none;font-weight:600;padding:14px 24px;border-radius:999px}
+h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+a{color:inherit}
+.b{background:#0F4A37;color:#FFF7F0;text-decoration:none;font-weight:600;padding:15px 28px;border-radius:999px}
+ol{margin:4px 0 0;padding-left:22px;display:grid;gap:8px;max-width:310px}
 </style>
 </head>
 <body>
 <img src="apple-touch-icon.png" alt="">
 <h1>Recettes</h1>
-<ol><li>Touche Partager</li><li>Choisis Sur l’écran d’accueil</li><li>Décoche Ouvrir en tant qu’app web, si la case existe</li><li>Touche Ajouter</li></ol>
-<a href="https://claude.ai/artifact/MNf6GXgVN5wkhKCmgL7JB6">Ouvrir le carnet</a>
+<a class="b" href="Recettes.mobileconfig">Installer sur l’iPhone</a>
+<ol><li>Ouvre cette page dans Safari</li><li>Touche Installer, puis Autoriser</li><li>Va dans Réglages, touche Profil téléchargé, puis Installer</li></ol>
+<a href="https://claude.ai/artifact/MNf6GXgVN5wkhKCmgL7JB6">Ouvrir le carnet sans installer</a>
 </body>
 </html>
