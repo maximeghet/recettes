@@ -21,8 +21,16 @@ ol{margin:4px 0 0;padding-left:22px;display:grid;gap:8px;max-width:310px}
 <body>
 <img src="apple-touch-icon.png" alt="">
 <h1>Recettes</h1>
-<a class="b" href="Recettes.mobileconfig">Installer sur l’iPhone</a>
+<a class="b" id="i" href="Recettes.mobileconfig">Installer sur l’iPhone</a>
 <ol><li>Ouvre cette page dans Safari</li><li>Touche Installer, puis Autoriser</li><li>Va dans Réglages, touche Profil téléchargé, puis Installer</li></ol>
+<p style="margin:0">Rien ne se passe ? <a id="j" href="Recettes.mobileconfig">Autre méthode</a></p>
 <a href="https://claude.ai/artifact/MNf6GXgVN5wkhKCmgL7JB6">Ouvrir le carnet sans installer</a>
+<script>
+// GitHub envoie le fichier avec un type générique : on le remet à Safari avec le type attendu pour un profil
+fetch('Recettes.mobileconfig').then(r=>{if(!r.ok)throw r.status;return r.arrayBuffer()}).then(b=>{
+  const u=URL.createObjectURL(new Blob([b],{type:'application/x-apple-aspen-config'})),i=document.getElementById('i');
+  i.href=u;i.download='Recettes.mobileconfig';document.getElementById('j').href=u;
+}).catch(e=>console.warn(e));
+</script>
 </body>
 </html>
